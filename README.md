@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained.
+> The code is provided for historical reference and may contain unpatched or unknown vulnerabilities.
+> It should not be used in production systems.
+
 # Molecular Dynamic Graph Neural Network
 
 We apply a temporal edge prediction model for weighted dynamic graphs to predict time-dependent changes in molecular structure. Molecules are represented as graphs, where vertices represent atoms, and edges represent euclidian distance between atom pairs. We use a subset of molecular trajectories from the ISO17 dataset. For more information, see http://quantum-machine.org/datasets/.
